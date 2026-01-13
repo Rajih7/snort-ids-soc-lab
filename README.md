@@ -1,40 +1,36 @@
-# Snort IDS – SOC Analyst Lab Project
+# Snort IDS SOC Lab – Network Intrusion Detection Case Study
 
 ## 📌 Project Overview
-This project demonstrates the setup, configuration, and usage of **Snort IDS** to detect malicious network activities in a controlled lab environment. The goal is to simulate real SOC analyst responsibilities such as alert monitoring, log analysis, and incident documentation.
+This project demonstrates the deployment, configuration, and operational use of Snort IDS
+to detect a multi-stage network attack in a controlled lab environment.
 
-## 🎯 Objectives
-- Deploy Snort IDS on Linux
-- Write custom detection rules
-- Detect reconnaissance and brute-force activities
-- Analyze alerts and logs
-- Document findings in SOC-style reports
+The complete incident investigation, detection logic, logs, and analysis are documented
+in the attached PDF report.
 
-## 🛠️ Lab Environment
-- Host OS: Windows
-- Virtualization: VirtualBox
-- Attacker: Kali Linux
-- Target: Metasploitable 2
-- IDS: Ubuntu Linux (Snort)
+## 🧠 Skills Demonstrated
+- Network Intrusion Detection (NIDS)
+- SOC Alert Analysis
+- Attack Kill Chain Analysis
+- MITRE ATT&CK Mapping
+- Snort Rule Writing
+- Incident Reporting & Documentation
 
-## 🔍 Use Cases Implemented
-- ICMP Flood Detection
-- Nmap Scan Detection
-- SSH Brute Force Attempt Detection
+## 🔍 Attack Scenario
+- ICMP Host Discovery
+- Nmap SYN Port Scanning
+- SSH Brute Force Attempt
 
-## 📊 Tools Used
-- Snort
-- Nmap
-- Metasploit
-- Linux CLI
+## 🛠 Tools Used
+- Snort IDS
+- Kali Linux
+- Ubuntu Linux
 - VirtualBox
 
-## 🧠 SOC Skills Demonstrated
-- Network traffic monitoring
-- IDS rule creation
-- Alert triage
-- Incident documentation
-- Defensive security mindset
+## 📄 Full Incident Report
+👉 **[Snort IDS Incident Report (PDF)](Snort_IDS_Report.pdf)**
 
-## 📂 Documentation
-Detailed setup steps, rules, test cases, logs, and final report are included in this repository.
+## 🎯 Role Alignment
+This project aligns with:
+- SOC Analyst (L1/L2)
+- Blue Team
+- Cybersecurity Analyst roles
